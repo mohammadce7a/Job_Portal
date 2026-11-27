@@ -1,18 +1,4 @@
 /mvnw text eol=lf
 *.cmd text eol=crlf
 
-*.js linguist-vendored
-*.css linguist-vendored
-*.map linguist-vendored
-
-*.js linguist-vendored
-*.css linguist-vendored
-*.map linguist-vendored
-
-src/main/resources/static/summernote/** linguist-vendored
-
-*.js linguist-vendored
-*.css linguist-vendored
-*.map linguist-vendored
-
-src/main/resources/static/summernote/** linguist-vendored
+src/main/resources/static/** linguist-vendored
